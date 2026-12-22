@@ -1,0 +1,20 @@
+Sorted by: priority
+CLIENT                  ID  TITLE                      PRIORITY  STATUS
+-----------------------------------------------------------------------
+Koopman Logistics        4  Email not syncing          high      closed
+MDM Auto Group           6  Backup job failed          high      open
+Mars Ltd                 1  VPN down                   high      closed
+Mars Ltd                13  System Crash               high      closed
+Koopman Logistics        5  Slow file server           medium    closed
+MDM Auto Group          12  Wi-Fi down                 medium    open
+MacAllister Financial    8  Firewall rule request      medium    open
+MacAllister Financial    9  Wi-Fi drops in boardroom   medium    open
+Mars Ltd                 3  New laptop setup           medium    open
+Koopman Logistics       11  Password Reset             low       closed
+MDM Auto Group           7  Password reset             low       closed
+MacAllister Financial   10  Antivirus renewal          low       closed
+Mars Ltd                 2  Printer offline            low       open
+
+Total tickets: 13   Open: 6   Closed: 7
+High: 4   Medium: 5   Low: 4
+Open high-priority tickets needing attention: 1
